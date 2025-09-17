@@ -1,0 +1,86 @@
+body{
+  background: rgb(255, 255, 255)
+}
+h1{
+   text-align: center;        
+   color: rgb(0, 0, 0);
+}
+h2{
+   text-align: center;
+   color: rgb(28, 29, 29);
+}
+p{
+text-align: center;
+color: rgb(17, 17, 17);
+font-size: 20px;
+font-family: Arial, Helvetica, sans-serif;
+}
+p strong{   
+  color: #00ff00;
+
+  }
+  #logo{
+   width: 200px;
+  }
+
+  #banner-principal{
+    width: 100%;
+  }
+
+  .banner{
+   width: 250px;
+   height: 250px;
+   border-radius: 40%;
+  }
+  header{
+   width: 100%;
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   padding: 20px;
+  }
+  .menu ul li{
+   display: inline;
+  }
+  .container{
+    display: flex;
+    justify-content: space-around;
+    padding: 40px;
+  }
+  .conteudo{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    max-width: 20%;
+
+  }
+  #video{
+    background: rgba(135, 200, 120, 1);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 500px;
+    border-bottom: 3px solid orange;
+  }
+  #video> .container > img{
+    height: 315px;
+  }
+  footer{
+    text-align: center;
+    padding: 20px;
+  }
+  .menu > ul > li > a:link{
+text-decoration: none;
+color: black;
+padding: 10px;
+ }
+ menu > ul > li > a:hover {
+  border-bottom: 2px solid rgb(2, 197, 2);
+  
+ }
+ .menu > ul > li > a:active{
+  color: #00ff00;
+  border-bottom: 2px solid #00ff00;
+font-weight: 700; 
+}
